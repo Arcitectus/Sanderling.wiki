@@ -1,6 +1,20 @@
 This document divides the API into two categories, sensing (reading from the eve online client) and acting (simulate input to the eve online client).
 
 ## Sensing
+The framework preprocess the data read from the eve online client. Whenever you read from the eve online client you can choose whether to read the raw or the preprocessed data. There are three different stages of processing and each one is represented by a property on the `HostSanderling` object:
+
+- `MemoryMeasurement`: returns the unprocessed data.
+- `MemoryMeasurementParsed`
+- `MemoryMeasurementAccumulation`: this returns data collected and connected from multiple points in time.
 
 ## Acting
+### Mouse Input
+The functions to simulate a mouse input take arguments of type `IUIElement` to describe the UIElements to act on. The Framework will move the mouse to a random point on the UIElement that is not occluded by other UIElements.
+
+Functions to use the mouse:
+
+- `MouseMove(IUIElement Destination)`
+- `MouseClickLeft(IUIElement Destination)`
+- `MouseClickRight(IUIElement Destination)`
+- `MouseDragAndDrop(IUIElement ElementToDrag, IUIElement Destination, MouseButtonIdEnum = MouseButtonIdEnum.Left)`:
 
