@@ -1,3 +1,5 @@
+[[Home|Home]]
+
 #### Bot Authors
 [[Bot API|Bot API]]
 
