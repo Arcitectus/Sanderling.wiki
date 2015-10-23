@@ -13,7 +13,7 @@ It helps you create and run eve online bots.**
 * the application requires Microsoft .NET Framework 4.5 which can be dowloaded from [http://www.microsoft.com/en-us/download/details.aspx?id=30653](http://www.microsoft.com/en-us/download/details.aspx?id=30653).
 
 ### Download
-Download the latest release from the [release section](https://github.com/Arcitectus/Sanderling/releases).
+Download the latest release from [https://github.com/Arcitectus/Sanderling/releases](https://github.com/Arcitectus/Sanderling/releases).
 
 ### Bot Authors
 To get started with creating bots, continue on the [[Script Engine|Script Engine]] page.
