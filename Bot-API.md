@@ -5,7 +5,7 @@ The framework preprocesses the data read from the eve online client. When readin
 
 - `MemoryMeasurement`: returns the unprocessed data.
 - `MemoryMeasurementParsed`
-- `MemoryMeasurementAccumulation`: this returns data collected and connected from multiple points in time.
+- `MemoryMeasurementAccu`: this returns data collected and connected from multiple points in time.
 
 ## Acting
 ### Mouse Input
