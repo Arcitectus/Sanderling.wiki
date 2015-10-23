@@ -3,21 +3,24 @@
 Sanderling is a botting framework for [eve online](https://www.eveonline.com).
 It helps you create and run eve online bots.
 
-## Features
+### Features
 * **safe**: does not inject into or write to the eve online client. That is why using it with eve online is not detectable.
 * **accurate & robust**: Sanderling uses memory reading to retrieve information about the game state. In contrast to screen scraping, this approach won't be thrown off by a noisy background or non-default UI settings.
-* **easy to use**: achieve quick results using the integrated script engine and API explorer.
+* **easy to use**: You will achieve quick results with the integrated script engine and API explorer.
 * **comprehensive**: Sanderling provides all tools needed to build mining, trading and mission bots.
 
-## Requirements
+### Requirements
 * the application requires Microsoft .NET Framework 4.5 which can be dowloaded from [http://www.microsoft.com/en-us/download/details.aspx?id=30653](http://www.microsoft.com/en-us/download/details.aspx?id=30653).
 
-## Bot Authors
-to get started with creating bots, see [[Script Engine|Script Engine]].
+### Download
+Download the latest release from the [release section](https://github.com/Arcitectus/Sanderling/releases).
 
-## Feedback
+### Bot Authors
+To get started with creating bots, continue on the [[Script Engine|Script Engine]] page.
+
+### Feedback
 Spotted a bug or have a feature request? File an issue [here](https://github.com/Arcitectus/Sanderling/issues) or at the [forum](http://forum.botengine.de/cat/eve-online).
 
-## Need Help?
+### Need Help?
 Got a question or need help with the development of your bot? Leave a message at [http://forum.botengine.de/cat/eve-online](http://forum.botengine.de/cat/eve-online).
 
