@@ -1,7 +1,6 @@
 # Sanderling
 
-**Sanderling is a botting framework for [eve online](https://www.eveonline.com).
-It helps you create and run eve online bots.**
+**Sanderling is a framework that helps you create and run [eve online](https://www.eveonline.com) bots.**
 
 ### Features
 * **safe**: does not inject into or write to the eve online client. That is why using it with eve online is not detectable.
