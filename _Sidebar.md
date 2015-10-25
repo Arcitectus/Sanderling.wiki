@@ -2,6 +2,8 @@
 
 [[Releases|Releases]]
 
+**[Forum](http://forum.botengine.de/cat/eve-online/)**
+
 #### Bot Authors
 [[Bot API|Bot API]]
 
