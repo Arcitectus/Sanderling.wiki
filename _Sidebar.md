@@ -8,4 +8,5 @@
 [[Script Engine|Script Engine]]
 
 #### Bot Users
+[Getting Started](https://github.com/Arcitectus/Sanderling/wiki/Getting-Started)
 

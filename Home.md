@@ -16,7 +16,10 @@ It helps you create and run eve online bots.**
 Download the latest release from [https://github.com/Arcitectus/Sanderling/releases](https://github.com/Arcitectus/Sanderling/releases).
 
 ### Bot Authors
-To get started with creating bots, continue on the [[Script Engine|Script Engine]] page.
+To get started with creating bots, read the [Getting Started Guide](https://github.com/Arcitectus/Sanderling/wiki/Getting-Started) and continue on the [[Script Engine|Script Engine]] page.
+
+### Bot Users
+[Getting Started Guide](https://github.com/Arcitectus/Sanderling/wiki/Getting-Started)
 
 ### Feedback
 Spotted a bug or have a feature request? File an issue [here](https://github.com/Arcitectus/Sanderling/issues) or at the [forum](http://forum.botengine.de/cat/eve-online).

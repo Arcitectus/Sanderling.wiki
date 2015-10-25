@@ -3,4 +3,7 @@ With the integrated script engine, you can create a bot using the [C# programmin
 The APIs/functions available in the script engine are described on the [[Bot API|Bot API]] page.
 
 ## user interface
-![](image/scriptengine.editor.png)
+![](image/scriptengine.log.png)
+
+![](image/scriptengine.staticanalysis.error.png)
+
