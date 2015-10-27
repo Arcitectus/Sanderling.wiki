@@ -8,5 +8,5 @@
 ![UI](image/botuser.png) 
 
 ## Included Bots ##
-The download includes a ready to use autopilot bot that travels along the route displayed in the Info Panel and warps directly to the gates/stations to reduce travel time compared to the ingame auto pilot.
+The download includes a ready to use autopilot bot that travels along the route displayed in the Info Panel. It warps directly to the gates/stations to reduce travel time compared to the ingame auto pilot.
 
