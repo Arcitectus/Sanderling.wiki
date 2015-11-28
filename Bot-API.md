@@ -1,4 +1,4 @@
-This document divides the API into three categories, [sensing](#sensing) (reading from the eve online client) and [acting](#acting) (simulate input to the eve online client) and [IDE](#IDE).
+This document divides the API into three categories, [sensing](#sensing) (reading from the eve online client) and [acting](#acting) (simulate input to the eve online client) and [IDE](#ide).
 
 # Sensing #
 The framework preprocesses the data read from the eve online client. When reading from the eve online client, you can choose whether to read the raw or the preprocessed data. There are three different stages of processing and each one is represented by a property on the `Sanderling` object:
