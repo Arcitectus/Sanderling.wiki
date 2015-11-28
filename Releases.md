@@ -7,8 +7,8 @@ The version is displayed in the "About" tab. The version id showed there corresp
 
 # History/Changelog
 
-##release v15.10.27
-* bugfix: Window members where not included in IWindowAgentDialogue.
+## release v15.10.27 ##
+* bugfix: Window members where not included in `IWindowAgentDialogue`.
 * feature: added parsing of mission information in agent dialogue window (shown in screenshot). This includes the objectives (with locations and items) and rewards of the mission. To see all the available properties, select an agent dialogue window in the API Explorer in the `MemoryMeasurementParsed` branch.
 * new scripting features:
  * added recommendations window (screenshot) which helps you to choose from commands available in the current context.
