@@ -28,4 +28,4 @@ Got a question or need help with the development of your bot? Leave a message at
 
 <br><br><br><br>
 
-![visualization of data read from eve online client memory.](image/uitree.extract.png)
+![visualization of data read from eve online client memory](image/uitree.extract.png)
