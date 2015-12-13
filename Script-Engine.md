@@ -20,7 +20,7 @@ In case the script contains syntax errors, the editor will underline the offendi
 
 ## debugging tools ##
 The next statement to be executed is highlighted in the editor when the script is running or pausing. The statement is also displayed together with a clickable link in the "current / last run"->"current state" section.
-Pause the script using the "pause" button and advance step by step through the script with the "step" button.
+Pause the script using the "pause" button and advance through the script step by step with the "step" button.
 
 ![single stepping through script](image/IDE.singlestep.gif)
 
