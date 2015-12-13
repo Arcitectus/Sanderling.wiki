@@ -1,5 +1,5 @@
 With the integrated script engine, you can create a bot using the [C# programming language](https://en.wikibooks.org/wiki/C_Sharp_Programming) and execute it right away.
-You won't have to worry much about the syntax even if you are new to C# since the editor helps you with that too, as you will see below.
+You won't have to worry much about syntax even if you are new to C# since the editor helps you with that too, as you will see below.
 
 # Features #
 * **[coding tools](#coding-tools)**: the script editor highlights syntax errors as you type and displays a list of commands available in the current context.
