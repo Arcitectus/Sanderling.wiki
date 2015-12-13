@@ -3,9 +3,9 @@ This document divides the API into three categories, [sensing](#sensing) (readin
 # Sensing #
 The framework preprocesses the data read from the eve online client. When reading from the eve online client, you can choose whether to read the raw or the preprocessed data. There are three different stages of processing and each one is represented by a property on the `Sanderling` object:
 
-- `MemoryMeasurement`: returns the unprocessed data.
-- `MemoryMeasurementParsed`
-- `MemoryMeasurementAccu`: this returns data collected and connected from multiple points in time.
+- `Sanderling.MemoryMeasurement`: returns the unprocessed data.
+- `Sanderling.MemoryMeasurementParsed`
+- `Sanderling.MemoryMeasurementAccu`: this returns data collected and connected from multiple points in time.
 
 ## API Explorer ##
 The API Explorer offers an easy way to find the sensor data you are looking for. It shows the available data from the last measurement in a hierarchical view.
@@ -19,10 +19,10 @@ The functions to simulate a mouse input take arguments of type `IUIElement` to d
 
 Functions to use the mouse:
 
-- `MouseMove(IUIElement Destination)`
-- `MouseClickLeft(IUIElement Destination)`
-- `MouseClickRight(IUIElement Destination)`
-- `MouseDragAndDrop(IUIElement ElementToDrag, IUIElement Destination, MouseButtonIdEnum = MouseButtonIdEnum.Left)`:
+- `Sanderling.MouseMove(IUIElement Destination)`
+- `Sanderling.MouseClickLeft(IUIElement Destination)`
+- `Sanderling.MouseClickRight(IUIElement Destination)`
+- `Sanderling.MouseDragAndDrop(IUIElement ElementToDrag, IUIElement Destination, MouseButtonIdEnum = MouseButtonIdEnum.Left)`:
 
 # IDE #
 ## Log ##
