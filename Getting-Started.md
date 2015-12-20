@@ -8,8 +8,8 @@
 ## Included Scripts ##
 The download comes with included scripts:
 
-* **0km Auto Pilot** `travel.simple.cs`: autopilot which travels along the route displayed in the Info Panel. It warps directly to the gates/stations to reduce travel time compared to the ingame auto pilot.
-* **Mining** `mine.ore.cs`: mines ore from asteroids and warps between bookmarked mining site and station to unload.
+* [**0km Auto Pilot** `travel.simple.cs`](https://github.com/Arcitectus/Sanderling/blob/master/src/Sanderling/Sanderling.Exe/sample/script/Travel.simple.cs): autopilot which travels along the route displayed in the Info Panel. It warps directly to the gates/stations to reduce travel time compared to the ingame auto pilot.
+* [**Mining** `mine.ore.cs`](https://github.com/Arcitectus/Sanderling/blob/master/src/Sanderling/Sanderling.Exe/sample/script/Mine.ore.cs): mines ore from asteroids and warps between bookmarked mining site and station to unload.
 
 To use one of the included scripts:
 
