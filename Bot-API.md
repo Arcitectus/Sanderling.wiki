@@ -36,7 +36,8 @@ simulates pressing a single key.
 `Sanderling.KeyboardPressCombined(IEnumerable<VirtualKeyCode> SetKey)`
 
 multiple keys at the same time.
-Examples:
+
+**Examples:**
 ```c#
 Sanderling.KeyboardPressCombined(new[]{ VirtualKeyCode.LMENU, VirtualKeyCode.F4});	// ALT + F4
 
