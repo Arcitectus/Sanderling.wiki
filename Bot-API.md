@@ -35,7 +35,7 @@ simulates pressing a single key.
 ### KeyboardPressCombined ###
 `Sanderling.KeyboardPressCombined(IEnumerable<VirtualKeyCode> SetKey)`
 
-multiple keys at the same time.
+simulates pressing multiple keys at the same time.
 
 **Examples:**
 ```c#
