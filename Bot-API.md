@@ -24,6 +24,33 @@ Functions to use the mouse:
 - `Sanderling.MouseClickRight(IUIElement Destination)`
 - `Sanderling.MouseDragAndDrop(IUIElement ElementToDrag, IUIElement Destination, MouseButtonIdEnum = MouseButtonIdEnum.Left)`:
 
+## Keyboard Input ##
+Functions to simulate input from the keyboard:
+
+### KeyboardPress ###
+`Sanderling.KeyboardPress(VirtualKeyCode Key)`
+
+simulates pressing a single key.
+
+### KeyboardPressCombined ###
+`Sanderling.KeyboardPressCombined(IEnumerable<VirtualKeyCode> SetKey)`
+
+multiple keys at the same time.
+Examples:
+```c#
+Sanderling.KeyboardPressCombined(new[]{ VirtualKeyCode.LMENU, VirtualKeyCode.F4});	// ALT + F4
+
+Sanderling.KeyboardPressCombined(new[]{ VirtualKeyCode.LCONTROL, VirtualKeyCode.F4});	// CTRL + F4
+```
+### TextEntry ###
+`Sanderling.TextEntry(string Text)`
+
+Enters the given string. Can be used for example with the filter in the inventory.
+example:
+```c#
+Sanderling.TextEntry("some text");
+```
+
 # IDE #
 ## Log ##
 ```c#
