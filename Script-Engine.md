@@ -20,8 +20,18 @@ In case the script contains invalid syntax, the editor will underline the offend
 ![recommendations](image/IDE.staticerror.png)
 
 ## debugging tools ##
+### current statement ###
 The next statement to be executed is highlighted in the editor when the script is running or pausing. The statement is also displayed together with a clickable link in the "current / last run"->"current state" section.
-Pause the script using the "pause" button and advance step by step through the script with the "step" button.
+### single stepping ###
+when the script is paused you can use the "step" button to let the script execute statement by statement.
 
 ![single stepping through script](image/IDE.singlestep.gif)
 
+### breakpoints ###
+Using breakpoints, you can instruct the script engine to pause execution once it reaches a particular statement. This works without modifying the script code and can be done while the script is running or pausing.
+
+To set a breakpoint on a statement, click on the editor margin right of the corresponding line number. A red circle will then appear to indicate that the breakpoint is enabled. Click on a enabled breakpoint to disable it.
+
+When the script is about to execute a statement with breakpoint enabled, it will pause execution and create a log entry for this event. 
+
+![setting a breakpoint](image/IDE.breakpoint.gif)
