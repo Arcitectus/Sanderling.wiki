@@ -4,7 +4,9 @@
 
 **[Forum](http://forum.botengine.de/cat/eve-online/)**
 
-#### Bot Authors
+#### Bot Creators
+[[Bot Creator Guide|Bot Creator Guide]]
+
 [[Bot API|Bot API]]
 
 [[Script Engine|Script Engine]]

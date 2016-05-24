@@ -14,8 +14,8 @@
 ### Download
 Download the latest release from [https://github.com/Arcitectus/Sanderling/releases](https://github.com/Arcitectus/Sanderling/releases).
 
-### Bot Authors
-To get started with creating bots, read the [Getting Started Guide](https://github.com/Arcitectus/Sanderling/wiki/Getting-Started) and continue on the [[Script Engine|Script Engine]] page.
+### Bot Creators
+[Bot Creator Guide](https://github.com/Arcitectus/Sanderling/wiki/Bot-Creator-Guide)
 
 ### Bot Users
 [Getting Started Guide](https://github.com/Arcitectus/Sanderling/wiki/Getting-Started)
