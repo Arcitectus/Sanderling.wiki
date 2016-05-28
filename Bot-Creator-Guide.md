@@ -18,14 +18,15 @@ In addition to memory reading, the following functions are available:
 - sending input to the eve online client over the windows desktop (building on the [InputSimulator](https://www.nuget.org/packages/InputSimulator/) interface).
 
 
-## memory reading bot at runtime ##
+### memory reading bot at runtime ###
 ![](image/Sanderling.overall.runtime.halb.png)
 
 The image above illustrates interactions between the parts that make up a botting solution at runtime.
 The interface used by the bot for memory reading is implemented as the .NET type `Sanderling.SimpleInterfaceServerDispatcher`.
 
-### steps to set up memory reading ###
+#### steps to set up memory reading ####
 
+- Add the assembly references from the sample application to your application. If those assemblies are missing, the memory reading might fail.
 - Create an instance of `Sanderling.SimpleInterfaceServerDispatcher` which is further referred to as `sensorServerDispatcher` and set its `LicenseClientConfig` property to configure license information including server address, license key and service version id:
 
 ```c#
