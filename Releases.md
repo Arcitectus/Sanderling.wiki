@@ -15,6 +15,7 @@ The version is displayed in the "About" tab. The version id showed there corresp
 
 ## release v16.04.12 ##
 [http://forum.botengine.de/thread/sanderling-release-v16-04-12/](http://forum.botengine.de/thread/sanderling-release-v16-04-12/)
+
 **The following improvements where made since release v16.03.09**
 - memory reading: the undock button provided by the `IWindowStation` was adjusted to changes in eve online client.
 - parsing: `IMenuEntry` now shows whether the entry `IsExpandable`
