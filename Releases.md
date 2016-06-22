@@ -7,6 +7,17 @@ The version is displayed in the "About" tab. The version id showed there corresp
 
 # History/Changelog
 
+## release v16.05.21 ##
+[http://forum.botengine.de/thread/sanderling-release-v16-05-21/](http://forum.botengine.de/thread/sanderling-release-v16-05-21/)
+
+**The following improvements where made since version 16.04.18:**
+- memory reading: fixed a bug that could prevent reading of "MyOrders" in regional market as reported at http://forum.botengine.de/thread/myorders/
+- memory reading: added reading of module overload indicator as requested in issue #7 
+- sample mining script: Add support for unloading to POS, based on contribution from eveminer: 017e2931bc9c273fc486378981506a288694ef9a
+- sample mining script improvements: expand tree in inventory to make ore hold visible: 438220c1d9a87352fe75139aa413b9806eb62103, select all items when unloading: 407c097ad66d8b4de6d5fe83f61c25f6e75e7898.
+- fixed a bug in the default config: e0c3192da0731ab182061a3387caaa4c4a61f2f4.
+
+
 ## release v16.04.18 ##
 **changes since v16.04.12:**
 - memory reading: fixed reading of `ServiceButton` in `WindowStation`
