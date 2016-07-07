@@ -14,7 +14,7 @@ List views are very popular as well. Places where they are used include:
 
 List views in the memory measurement implement the [`IListViewAndControl` interface](https://github.com/Arcitectus/Sanderling/blob/master/src/Sanderling.Interface/Sanderling.Interface/MemoryStruct/ListView.cs). This interface has three properties:
 
-- `ColumnHeader`: the set of headers of the columns, in some cases they can be used for sorting the view.
+- `ColumnHeader`: the set of headers of the columns. In some cases the view can be sorted by clicking on a column header.
 - `Scroll`: UIElements used for scrolling through the list.
 - `Entry`: the set of entries visible in the list view. For example, in the inventory, each entry corresponds to an item stack.
 
