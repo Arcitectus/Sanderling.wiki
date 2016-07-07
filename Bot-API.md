@@ -9,7 +9,7 @@ The value behind this property also contains the properties `Begin` and `End` wh
 
 There are multiple ways to explore the available data structures:
 
-- the [MemoryMeasurement](#memorymeasurement) page contains details for portions of the measurement.
+- the [Memory Measurement](MemoryMeasurement) page contains details for portions of the measurement.
 - [API Explorer](#api-explorer)
 - [completion suggestions in the IDE](Script Engine)
 - reading the source code of the types in the namespaces [`Sanderling.Interface.MemoryStruct`](https://github.com/Arcitectus/Sanderling/tree/master/src/Sanderling.Interface/Sanderling.Interface/MemoryStruct) and [`Sanderling.Parse`](https://github.com/Arcitectus/Sanderling/tree/master/src/Sanderling/Sanderling/Parse).
