@@ -31,20 +31,9 @@ The interface used by the bot for memory reading is implemented as the .NET type
 
 ```c#
 
-var licenseClientConfig = new LicenseClientConfig
-{
-	ApiVersionAddress = Config.LicenseServerAddress,
-	Request = new AuthRequest
-	{
-		ServiceId = Config.ServiceId,
-		LicenseKey = Config.LicenseKey,
-		Consume = true,
-	},
-};
-
 var sensorServerDispatcher = new SimpleInterfaceServerDispatcher
 {
-	LicenseClientConfig = licenseClientConfig,
+	LicenseClientConfig = Sanderling.ExeConfig.LicenseClientDefault,
 };
 
 ```
