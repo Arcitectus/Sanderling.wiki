@@ -9,6 +9,8 @@
 
 [[Bot API|Bot API]]
 
+[[Memory Measurement|MemoryMeasurement]]
+
 [[Script Engine|Script Engine]]
 
 #### Bot Users

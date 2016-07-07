@@ -7,8 +7,9 @@ The framework reads data from the eve online clients memory in batches called "M
 All the data in the last measurement can be accessed from the property `Sanderling.MemoryMeasurementParsed`.
 The value behind this property also contains the properties `Begin` and `End` which describe the timespan (milliseconds) in which the measurement was taken. For an example of how a measurement can look like, see the screenshot in the [API Explorer](#api-explorer) section.
 
-There are three ways to explore the available data structures:
+There are multiple ways to explore the available data structures:
 
+- the [MemoryMeasurement](#memorymeasurement) page contains details for portions of the measurement.
 - [API Explorer](#api-explorer)
 - [completion suggestions in the IDE](Script Engine)
 - reading the source code of the types in the namespaces [`Sanderling.Interface.MemoryStruct`](https://github.com/Arcitectus/Sanderling/tree/master/src/Sanderling.Interface/Sanderling.Interface/MemoryStruct) and [`Sanderling.Parse`](https://github.com/Arcitectus/Sanderling/tree/master/src/Sanderling/Sanderling/Parse).
