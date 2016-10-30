@@ -16,3 +16,4 @@
 #### Bot Users
 [Getting Started](https://github.com/Arcitectus/Sanderling/wiki/Getting-Started)
 
+[[List of eve online bots|List of eve online bots]]
