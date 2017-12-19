@@ -5,7 +5,7 @@ If you are not familiar with visual studio or programming, this is the recommend
 To create a bot, download the latest release of the Sanderling executable from the releases page and continue on the [[Getting Started|Getting Started]] and [[Script Engine|Script Engine]] wiki pages.
 <br>
 The downloaded executable file contains sample scripts for example for mining or traveling which demonstrate how to go about typical tasks.
-There is also a section in the forum containing scripts developed by other users at [http://forum.botengine.de/cat/user-submitted-scripts/](http://forum.botengine.de/cat/user-submitted-scripts/) 
+There is also a section in the forum containing scripts developed by other users at [http://forum.botengine.de/tags/script](http://forum.botengine.de/tags/script)
 
 
 ## using the .NET API ##
