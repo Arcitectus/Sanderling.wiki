@@ -10,7 +10,7 @@ The screenshot below shows the menus from two measurements. For each measurement
 List views are very popular as well. Places where they are used include:
 
 - [overview](https://github.com/Arcitectus/Sanderling/blob/master/src/Sanderling/Sanderling/Parse/Overview.cs)
-- [inventory](https://github.com/Arcitectus/Sanderling/blob/master/src/Sanderling.Interface/Sanderling.Interface/MemoryStruct/Inventory.cs)
+- [inventory](https://github.com/Arcitectus/Sanderling/blob/master/src/Sanderling/Sanderling/Parse/Inventory.cs)
 - probe scanner
 - people & places
 - fitting management
