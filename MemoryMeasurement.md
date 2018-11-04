@@ -15,7 +15,7 @@ List views are very popular as well. Places where they are used include:
 - people & places
 - fitting management
 
-List views in the memory measurement implement the [`IListViewAndControl` interface](https://github.com/Arcitectus/Sanderling/blob/master/src/Sanderling.Interface/Sanderling.Interface/MemoryStruct/ListView.cs). This interface has three properties:
+List views in the memory measurement implement the [`IListViewAndControl` interface](https://github.com/Arcitectus/Sanderling/blob/master/src/Sanderling/Sanderling.Interface/MemoryStruct/ListView.cs). This interface has three properties:
 
 - `ColumnHeader`: the set of headers of the columns. In some cases the view can be sorted by clicking on a column header.
 - `Scroll`: UIElements used for scrolling through the list.
